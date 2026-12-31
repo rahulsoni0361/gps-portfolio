@@ -42,3 +42,6 @@ Hardware is only as good as the math it computes. To guarantee bit-accuracy, we 
 - **Embedded Software**: Python, PYNQ framework, Zynq Processing System (PS) to Programmable Logic (PL) communication (AXI4-Lite, AXI4-Stream, DMA).
 - **Domain Expertise**: GNSS Baseband Processing, Phase-Locked Loops (PLL), Delay-Locked Loops (DLL), Numerically Controlled Oscillators (NCO).
 
+
+---
+Built by **Rahul Soni** — [elexResearch](https://elexresearch.com/) · [GPS L1 FPGA Case Study](https://elexresearch.com/building-a-custom-gps-l1-tracking-engine-on-fpga/)
